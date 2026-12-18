@@ -1,12 +1,12 @@
 {
   "ios": {
-    "min_version": "1.7.10",
-    "latest_version": "1.7.10",
+    "min_version": "1.7.17",
+    "latest_version": "1.7.17",
     "store_url": "https://apps.apple.com/app/"
   },
   "android": {
-    "min_version": "1.7.10",
-    "latest_version": "1.7.10",
+    "min_version": "1.7.17",
+    "latest_version": "1.7.17",
     "store_url": "https://play.google.com/store/apps/"
   }
 }
